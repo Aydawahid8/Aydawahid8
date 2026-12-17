@@ -1,16 +1,26 @@
 ## Hi there 👋
 
-<!--
-**Aydawahid8/Aydawahid8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ayda Wahid 👋
 
-Here are some ideas to get you started:
+🎓 First-Year Software Engineering Student  
+🏫 College of Engineering, Salahaddin University-Erbil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I am a first-year Software Engineering student.
+I am interested in programming and technology.
+I enjoy learning new skills and improving my knowledge.
+
+## Skills
+- Java (Basics)
+- Programming Fundamentals
+- Microsoft Word
+- Problem Solving
+
+## Currently Learning
+- Java Programming
+- Software Engineering
+- Computer Science
+
+## Contact
+- Email: aydawahid8@gmail.com
+- GitHub: https://github.com/aydawahid8
